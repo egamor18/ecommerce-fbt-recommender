@@ -1,0 +1,45 @@
+{
+	"type": "record",
+	"name": "Interactions",
+	"namespace": "com.amazonaws.personalize.schema",
+	"fields": [
+		{
+			"name": "USER_ID",
+			"type": "string"
+		},
+		{
+			"name": "ITEM_ID",
+			"type": "string"
+		},
+		{
+			"name": "TIMESTAMP",
+			"type": "long"
+		},
+		{
+			"name": "EVENT_TYPE",
+			"type": "string"
+		},
+		{
+			"name": "QUANTITY",
+			"type": [
+				"long",
+				"null"
+			]
+		},
+		{
+			"name": "PRICE",
+			"type": [
+				"float",
+				"null"
+			]
+		},
+		{
+			"name": "DESCRIPTION",
+			"type": [
+				"string",
+				"null"
+			]
+		}
+	],
+	"version": "1.0"
+}
